@@ -6,8 +6,10 @@
 
 | | 받는 파일 | 되는 PC |
 |---|---|---|
-| Mac | `business-os-<버전>-arm64.dmg` (같은 앱을 압축한 `business-os-<버전>-arm64.zip`도 있습니다) | 애플 실리콘(M 칩) 맥. 인텔 맥용 파일은 없습니다 |
+| Mac | `business-os-<버전>-universal.dmg` (같은 앱을 압축한 `business-os-<버전>-universal.zip`도 있습니다) | 0.1.16 부터 애플 실리콘(M 칩) 맥과 인텔 맥 모두. 0.1.15 까지는 `business-os-<버전>-arm64.dmg` 하나이고 애플 실리콘 맥에서만 됩니다 |
 | Windows | `coworkcity-setup-<버전>.exe` | Windows 10·11 (x64) |
+
+0.1.16 부터 릴리스에 같이 있는 `business-os-<버전>-arm64.dmg`·`.zip` 은 `-universal` 과 같은 파일입니다(이미 깔린 앱이 업데이트할 때 찾는 이름). 직접 받을 때는 `-universal.dmg` 를 받으면 됩니다.
 
 릴리스에 같이 있는 `business-os-setup-<버전>.exe` 는 이미 깔린 앱이 업데이트할 때 받는 파일입니다. `coworkcity-setup-<버전>.exe` 와 같은 파일이니 직접 받을 때는 `coworkcity-setup-<버전>.exe` 를 받으면 됩니다. (0.1.6 처럼 앞의 판에는 `business-os-setup-<버전>.exe` 하나만 있습니다. 그때는 그것을 받습니다.)
 
